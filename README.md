@@ -1,18 +1,17 @@
 🏆 ArenaX --- Contest Management Platform
 =======================================
 
-[![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)](https://nodejs.org/)\
-[![Express.js](https://img.shields.io/badge/Express.js-Backend-black?logo=express)](https://expressjs.com/)\
-[](https://mongodb.com/)
-
-[](https://mongodb.com/)\
-[![Mongoose](https://img.shields.io/badge/Mongoose-ODM-red?logo=mongoose)](https://mongoosejs.com/)\
-[![JWT](https://img.shields.io/badge/JWT-Authentication-orange?logo=jsonwebtokens)](https://jwt.io/)\
-[](https://www.docker.com/)\
-[](https://docs.docker.com/compose/)\
-[![Postman](https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman)](https://www.postman.com/)\
-[![Git](https://img.shields.io/badge/Git-Version%20Control-black?logo=git)](https://git-scm.com/)\
+[![Mongo Express](https://img.shields.io/badge/Mongo--Express-Admin%20UI-green?logo=mongodb&logoColor=white)](https://github.com/mongo-express/mongo-express)
+[![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-Backend-black?logo=express)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas%20or%20Local-green?logo=mongodb)](https://mongodb.com/)
+[![Mongoose](https://img.shields.io/badge/Mongoose-ODM-red?logo=mongoose)](https://mongoosejs.com/)
+[![JWT](https://img.shields.io/badge/JWT-Authentication-orange?logo=jsonwebtokens)](https://jwt.io/)
+[![Postman](https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman)](https://www.postman.com/)
+[![Git](https://img.shields.io/badge/Git-Version%20Control-black?logo=git)](https://git-scm.com/)
 [![MacOS](https://img.shields.io/badge/MacOS-Development%20Environment-grey?logo=apple)](https://apple.com/macos)
+[![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+
 
 * * * * *
 
